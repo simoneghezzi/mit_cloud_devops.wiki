@@ -1,0 +1,15 @@
+Welcome to the mit_cloud_devops wiki!
+
+Here I will collect my notes on the course. It's composed of 8 modules, so I'll create one wiki page each.
+
+1. Module 1
+1. Module 2
+1. Module 3
+1. Module 4
+1. Module 5
+1. Module 6
+1. Module 7
+1. Module 8
+
+
+
