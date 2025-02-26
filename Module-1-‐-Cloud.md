@@ -27,4 +27,16 @@ Another issue is the cloud formation templates, needed to configure the structur
 Thankfully, there are tools that simplify this process, such as **AWS CDK**, that requires 20 lines of code to generate 5.000 lines of JSON.
 
  
+**History: from Internet to the Cloud**
+The web came in the early 90's, and this made huge amounts of data available to people as well as to machines, through AI, that can now  learn the world. 
+Accenture's CEO said that half of the Fortune 500 companies in 2000 went either bankrupt or got acquired, and the main reason was their inability to become digital. Today's companie must have at least one technologist in their boards, someone who understands cloud or blockchain.  
+
+Being the first to have access to some type of knowledge can give a competitive advantage; i.e. this visual is not standard yet, but imagine a team that can access these stats, for each opponent, each team member, etc.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/3c5ecc35-c108-4b43-a46b-b3f72ca5ccbe" />
+
+
+The cloud is condensating many best practices and making it simpler to manage IT and data operations. It provides not only the machines, but also layers of software. Building a web server takes 5 minutes in the cloud, vs. weeks on premises. As of today, it makes little sense to build a data center for your company.  
+
+
  
