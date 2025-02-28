@@ -3,7 +3,7 @@ It can be seen in agriculture, in automotive, and in many devices that are sold 
 One key element of the cloud is the physical separation of storage and compute: it means that storage is typically separated from the machine, and the connection happens via network cables, today in 2025 normally 100 Gbit/sec. Typically, you rent some storage and this gets mounted on the machine, meaning that some disk space is now dedicated to you for this EC2 instance, for example.  
 
 3 important concepts in the cloud are:
-- Microservices
+- Microservices ([introduced by this article](https://martinfowler.com/articles/enterpriseREST.html#versioning))
 - Serverless
 - Lambda functions
 
