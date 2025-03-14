@@ -1,3 +1,5 @@
+
+## Containers
 Containers abstract the operating system, so that the code can be exchanged across machines with different OSs.  
 Before containers, virtual machines were used, i.e. the OS + the application. It was portable but heavy.
 Containers leverage the Linux OS (the kernel in particular) that runs either on the hosting machine or on a VM in Docker Desktop.
@@ -55,4 +57,19 @@ Suppose I create a python file hello.py on python 3.9 and using pandas:
   - `docker push <your-dockerhub-username>/hello`
 
 
+Now, suppose you have built a website but you need to interface it to a database; in this case, you can simply create an image of your site, based on an existing image of node for example.  
+Then, you can simply download the database image together with your image, network them together and make them work together.
+The rule is **one process per container**.
 
+docker-compose is enough usually up to 10 containers or for local projects.
+kubernetes is needed in the cloud when you have more than 10 containers. Kubernetes offers scaling, load balancing, auto-restart in case of failur, and more.
+
+
+***
+
+
+## PKI: Public Key Infrastructure
+
+The method of public key and private key makes two jobs essentially one is to encrypt a message and the other one is a digital signature and this major differ in the way public and private key are used.  
+- Suppose that you want to **encrypt the message**: you ask the counterpart to send you her public key and you will use it to encrypt the message. Then the other part will be the only one who can decrypt the message using her private key.  
+- On the other side, if you want to produce a **digital signature**, you give your public key to the counterpart who will need to verify your digital signature and you use your private key to digitally sign the document. Everybody (but hopefully only the counterpart) will be able to verify that **the signature is yours** because it can only be opened with your public key, and also that **the document has not been changed** since because what what you act like is a hash of the document so they will hash their own document and verify their hashing is the same as yours.
