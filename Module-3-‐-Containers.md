@@ -18,7 +18,7 @@ The instructions to build that image may be just a dozen or so lines in the "Doc
 Create an application (i.e. hello.py) and to share:
 1. Create a **docker file** with the components and installations needed, i.e. my python files, pip install python, some python library, which ports to expose, etc.
 2. `docker build` --> docker reads the docker file and creates the docker image
-3. Publish in DockerHub (tag + upload) using , or save as .tar and share with others
+3. Publish in DockerHub (tag + upload), or save as .tar and share with others
 
 Use the application:
 1. `docker pull <image_name>` Download from DockerHub
@@ -27,21 +27,32 @@ Use the application:
   - `docker-compose up` launches all containers defined in the .yaml
   - `docker-compose down` terminates them
 
-Suppose I create a python file hello.py on python 3.9 and using pandas; the docker file would look something like this. Note that it uses an existing image (the official Python 3.9 image) and then builds on top:  
+Suppose I create a python file hello.py on python 3.9 and using pandas:
+`import pandas as pd  `  
+`print("hello world!")`  
 
-`# Use a Python base image`
-`FROM python:3.9`
+1. The docker file would look something like this. Note that it uses an existing image (the official Python 3.9 image) and then builds on top:  
 
-`# Set the working directory inside the container`
-`WORKDIR /app`
+`# Use a Python base image`  
+`FROM python:3.9`  
 
-`# Copy the script into the container`
-`COPY hello.py .`
+`# Set the working directory inside the container`  
+`WORKDIR /app`  
 
-`# Install dependencies`
-`RUN pip install --no-cache-dir pandas`
+`# Copy the script into the container`  
+`COPY hello.py .`. 
 
-`# Command to run the script`
-`CMD ["python", "hello.py"]`
+`# Install dependencies`  
+`RUN pip install --no-cache-dir pandas`  
+
+`# Command to run the script`  
+`CMD ["python", "hello.py"]`  
+
+2. `docker build -t hello .` Run the container to make sure it workd: `docker run hello`
+3. save as .tar: `docker save -o hello.tar hello` or publish on DockerHub: 
+  - `docker login -u <your-dockerhub-username>`
+  - `docker tag hello <your-dockerhub-username>/hello`
+  - `docker push <your-dockerhub-username>/hello`
+
 
 
