@@ -15,10 +15,10 @@ Container images can be built on top of other container images, much like a stac
 Once we have an image built, we can store that image in a Cloud repository, such as DockerHub, and use it to provision machines in the Cloud or share it within our organization.  
 The instructions to build that image may be just a dozen or so lines in the "Dockerfile":  
 
-Create an application and to share:
+Create an application (i.e. hello.py) and to share:
 1. Create a **docker file** with the components and installations needed, i.e. my python files, pip install python, some python library, which ports to expose, etc.
 2. `docker build` --> docker reads the docker file and creates the docker image
-3. Publish in DockerHub
+3. Publish in DockerHub (tag + upload) using , or save as .tar and share with others
 
 Use the application:
 1. `docker pull <image_name>` Download from DockerHub
@@ -27,8 +27,21 @@ Use the application:
   - `docker-compose up` launches all containers defined in the .yaml
   - `docker-compose down` terminates them
 
-Suppose I create a python file p.py on python 3.5 and using pandas; the docker file would look something like this. Note that it uses an existing image (the official Python 3.5 image) and then builds on top:  
+Suppose I create a python file hello.py on python 3.9 and using pandas; the docker file would look something like this. Note that it uses an existing image (the official Python 3.9 image) and then builds on top:  
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/1fee68ee-b5a3-4796-a1e7-8db8bf6854d9" />
+`# Use a Python base image`
+`FROM python:3.9`
+
+`# Set the working directory inside the container`
+`WORKDIR /app`
+
+`# Copy the script into the container`
+`COPY hello.py .`
+
+`# Install dependencies`
+`RUN pip install --no-cache-dir pandas`
+
+`# Command to run the script`
+`CMD ["python", "hello.py"]`
 
 
