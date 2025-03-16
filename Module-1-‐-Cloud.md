@@ -1,3 +1,8 @@
+Before the cloud, there was on-premises; then came the private cloud: you rent servers from a company that does the maintenance for you.
+AWS started this way, but then introduced a layer between the user and the machines, and abstracted part of the details.
+For example, when you rent an EC2 T2.micro, youare actually allocated, through a virtual machine, a portion of a bigger server.
+
+
 Information is giving any company a competitive advantage to outperform the competition.  
 It can be seen in agriculture, in automotive, and in many devices that are sold today, they all send data back to the company about the device and the way it is used by the users. This allow to build better products, predict failures, etc.  
 One key element of the cloud is the physical separation of storage and compute: it means that storage is typically separated from the machine, and the connection happens via network cables, today in 2025 normally 100 Gbit/sec. Typically, you rent some storage and this gets mounted on the machine, meaning that some disk space is now dedicated to you for this EC2 instance, for example.  
