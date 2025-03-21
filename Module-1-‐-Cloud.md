@@ -1,6 +1,9 @@
+The cloud operates a data center much better that your company can do on its own.  
+This is not only because you rent the hardware; the cloud has also a layer of software, a bunch of tools that consolidate best practices and facilitate reaching your company's goals faster and cheaper.
+
 Before the cloud, there was on-premises; then came the private cloud: you rent servers from a company that does the maintenance for you.
 AWS started this way, but then introduced a layer between the user and the machines, and abstracted part of the details.
-For example, when you rent an EC2 T2.micro, youare actually allocated, through a virtual machine, a portion of a bigger server.
+For example, when you rent an EC2 T2.micro, you are actually allocated, through a virtual machine, a portion of a bigger server.
 
 
 Information is giving any company a competitive advantage to outperform the competition.  
