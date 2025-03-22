@@ -2,7 +2,7 @@
 Before devops started, in 2009, developers used to throw their software "over-the-wall" to testers; testers would do the same with software operations.  
 Dev and Ops used to have opposite goals:  
 
-![image](https://github.com/user-attachments/assets/c6fc130f-186a-4152-b2ae-8b8f331cf0b7)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c6fc130f-186a-4152-b2ae-8b8f331cf0b7" />
 
 Today these roles are disappearing: now there are just **software engineers who design, test and deploy their own software**, normally using CI/CD tools.  
 At the same time, devops embraces the MVP mentality of Lean and Agile, bringing the product to the customer asap and iterating multiple times. This is the concept of **small batch sizes**.
