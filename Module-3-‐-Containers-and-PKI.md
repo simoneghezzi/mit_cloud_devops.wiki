@@ -14,7 +14,9 @@ Containers are lighter, because they only add the kernel and only the functional
 **Containers are very fast.**  
 
 Container images can be built on top of other container images, much like a stack of books. For example, a standardized image for Linux could have Node.js and NPM and build on top of it. On top of that, we could add our own application image of an Express Web Server from NPM.  
-Once we have an image built, we can store that image in a Cloud repository, such as DockerHub, and use it to provision machines in the Cloud or share it within our organization.  
+Once we have an image built, we can store that image in a Cloud repository, such as DockerHub, and use it to provision machines in the Cloud or share it within our organization. 
+So while a container only runs one process, it can be composed of a stack of layers, i.e. python and a python script on top, or node.js and NPM + something else.
+ 
 The instructions to build that image may be just a dozen or so lines in the "Dockerfile":  
 
 Create an application (i.e. hello.py) and to share:
