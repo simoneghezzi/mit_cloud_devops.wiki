@@ -1,7 +1,7 @@
 The cloud operates a data center much better that your company can do on its own.  
 This is not only because you rent the hardware; the cloud has also a layer of software, a bunch of tools that consolidate best practices and facilitate reaching your company's goals faster and cheaper.
 
-**Agility and speed are what makes the cloud attractive to companies, they become more competitive at no additional cost, or with 30% cost savings according to MIT.**
+**Agility and speed are what makes the cloud attractive to companies, they can change tools and architecture more easily, becoming more competitive as well as achieving 30% cost savings, according to MIT.**
 
 Before the cloud, there was on-premises; then came the private cloud: you rent servers from a company that does the maintenance for you.
 AWS started this way, but then introduced a layer between the user and the machines, and abstracted part of the details.
