@@ -46,6 +46,54 @@ Ge invested 4 billions on an internal software that failed to deliver their tran
 Netflix made their ERP system into pieces, and replaced it with 20-30 pipelines. Theit teams delivered, and this allowed them to change and innovate much faster. [more from their blog](https://netflixtechblog.com/5-lessons-weve-learned-using-aws-1f2a28588e4c)
 
 
+### Data Architecture
+
+Architecting is the art of simplification.
+
+<img width="454" alt="image" src="https://github.com/user-attachments/assets/047e271a-4445-4323-995d-2ff8aa1a842f" />
+
+As steve Jobs said, when you start looking at a problem and it looks very simple, you don't really understand the complexity of the problem.   
+Then, you get into the problem and you see that it's really complicated, and you start giving convoluted solutions. That's where most people stop. If you try hard enough, you will eventually find the key, the underlying principles of the problem, and come up with an elegant, beautiful solution that works.
+
+We tried to build monoliths and failed; now we with the cloud, we are building loosely coupled architectures.
+The goal is to decompose and structure complexity, so we can deal with it, modify and test it. 
+Brian Kernighan, one of the creators of Unix, said "debugging is twice as difficult as writing code, so if we try to write the code as cleverly as possible, we are by definition not smart enough to debug it".  
+
+![image](https://github.com/user-attachments/assets/6609e461-d3fe-4a78-8933-637afa47d844)
+
+Pillars of well-architected software:
+- tests are built-in
+- security is built-in
+- Reliability: we need to be able to recover from errors and failures
+- Performance efficiency
+- Cost optimization
+- Operational excellence: DevOps + deploy MVP
+
+<img width="437" alt="image" src="https://github.com/user-attachments/assets/20ed6a27-579b-44ca-8b04-7ae7c5ad1801" />
+
+In the book above, Roger sessions categorizes different layers of the company architecture, based on how fast the clock ticks in each:
+1. IT, where the clock ticks very fast
+2. Enterprise architechture
+3. Business structure, where the clock ticks very slow
+
+The architecture should follow this 3 layers.
+Each layer should be made of components that are loosely coupled with each other
+However, across layers, there should be as little coupling as possible 
+
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/b1baad22-3e6d-4a88-b9b9-e028403eea8e" />
+<img width="449" alt="image" src="https://github.com/user-attachments/assets/adc188aa-bb86-4be2-b276-291e72b83ddb" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/eff92f09-c506-47e5-904f-55958dd943a5" />
+<img width="774" alt="image" src="https://github.com/user-attachments/assets/ef2bd892-fa18-4504-bcc9-d7308577ed41" />
+
+
+### John Boyd and the OODA Loop
+Contrary to what many might think, the Toyota production system and the japanese total quality management was inspired by an American statistician, William Edwards Deming.  
+Deming introduced the concept of Plan-Do-Check-Act which is the foundational iteration process that makes the Kaizen, continuous improvement, happen.
+This cycle was inspired by the OODA loop from US military pilot John Boyd. He studied performance of the F86 compared to the MIG in the Korean was, and concluded that despite the MIG being a much better fighter jet, the kill ratio was 10x better for the F86, mainly because the F86 had hydraulic steering and better visibility, and those 2 factors allowed the pilot to get feedback faster.
+
+
+
+
 
 
 
