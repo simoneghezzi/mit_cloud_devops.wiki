@@ -18,5 +18,14 @@ Netflix moved very aggressively to the cloud but it took them [7 years](https://
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/31dad3c2-222d-4290-b0ed-8d8a490708f1" />
 
+Business cases: VS Code moving to the left
+
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/bde170c8-ca99-4422-9cc7-34edf499bb12" />
+
+When Microsoft moved to the cloud, they gradually started changing the way they worked, i.e. the way they were doing testing at VS code.
+The cloud typically helps you transition from monolithic to loosely coupled. In this case, it allowed to increase the number of unit tests and reduce the number of functional tests.
+Previously, when someone changed the main branch, the suite of tests would take 12 hours. So the feedback loop took very long and there were many errors, so took very long to intruduce a change.
+Decision was to "shift left", which means increase unit tests and reduce integration tests, and make test usable universally, not as manual, private checks by the developer, but as part of the official code, and these unit tests also run in production.
+
 
 
