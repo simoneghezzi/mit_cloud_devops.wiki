@@ -86,6 +86,8 @@ However, across layers, there should be as little coupling as possible
 <img width="774" alt="image" src="https://github.com/user-attachments/assets/ef2bd892-fa18-4504-bcc9-d7308577ed41" />
 
 
+**Not how enterprise architecture is the in-between space where business and technology can speak a common language.**
+
 ### John Boyd and the OODA Loop
 Contrary to what many might think, the Toyota production system and the japanese total quality management was inspired by an American statistician, William Edwards Deming.  
 Deming introduced the concept of Plan-Do-Check-Act which is the foundational iteration process that makes the Kaizen, continuous improvement, happen.
