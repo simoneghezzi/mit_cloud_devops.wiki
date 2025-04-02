@@ -11,10 +11,10 @@ You literally don't see the server.
 Examples of serverless applications are storage (i.e. S3 to serve a statis website is a serverless application), chatbots, natural language processing, image recognition, databases (i.e. Google Firebase), API gateways, IAM services, messaging services and (Lambda) functions.
 Note how a server can be a database server, too.
 
-Limitations:
-❌ Cold starts can be an issue for latency-sensitive services.
-❌ Timeout limits (e.g., AWS Lambda max 15 minutes).
-❌ Stateful logic or heavy-duty computing may not be a good fit.  
-❌ Lock in: make sure you run stuff on docker and kubernetes, and that you are well encapsulated, to avoind being locked in
+Limitations:  
+❌ Cold starts can be an issue for latency-sensitive services.  
+❌ Timeout limits (e.g., AWS Lambda max 15 minutes).  
+❌ Stateful logic or heavy-duty computing may not be a good fit.   
+❌ Lock in: make sure you run stuff on docker and kubernetes, and that you are well encapsulated, to avoind being locked in  
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b4b38289-1e43-453b-8b66-4418ba1c95ca" />
