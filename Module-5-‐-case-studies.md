@@ -1,3 +1,5 @@
+### The process of migrating to the cloud
+
 Adopting the cloud is a progressive journey involving several steps.
 
 3 technological steps:
@@ -26,8 +28,9 @@ Netflix moved very aggressively to the cloud but it took them [7 years](https://
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/31dad3c2-222d-4290-b0ed-8d8a490708f1" />
 
-### Business cases
 
+
+### Business cases
 
 **VS Code moving to the left**
 
