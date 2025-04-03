@@ -1,3 +1,5 @@
+### Serverless
+
 In the beginning, it was big computers on premises running a monolothic application.  
 Then came virtual machines, still monolithic but more portable.  
 Then came microservices: the steps can run on separate machines, typically containers, and talk via API with one another.  
@@ -21,3 +23,23 @@ Limitations:
 ❌ Lock in: make sure you run stuff on docker and kubernetes, and that you are well encapsulated, to avoind being locked in  
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b4b38289-1e43-453b-8b66-4418ba1c95ca" />
+
+
+### Microservices
+
+Microservices are an architectural style and not a specification, so the definition is not too strict.
+The monolithic systems such as SAP or Oracle require dozens or hundreds of people to make changes, migrate, update.
+What happened around 2010 is that companies started to break down those systems into pieces and bring them into the cloud, with services and serverless functions bringing traffic through those services.
+
+The important thing to understand them, is that **microservices mimic the internet: small pieces loosely joint**. it's a very successful, de-centralized system.
+The key question is: can you make changes, version, update, patch your service without impacting those relying on it? this is a great test to see if you have the right contruction or not. The other test is, if you have to update multiple services together, they are not loosely coupled. 
+Another important point is that each microservice is a separate machine and has a separate database. if one service goes down, the others should survive, like the internet, the spirit that if a line goes down during war, the message can be routed through other lines.
+Share nothing, keep the microservices independent.
+Deploy not in VMs but in containers, ideally on separate machines in the cloud, otherwise fine on the same machine, you have a single point of failure but still manage the services independently.
+If you manage to be stateless, this allows you to auto-scale up and down easily.
+
+
+
+
+
+
