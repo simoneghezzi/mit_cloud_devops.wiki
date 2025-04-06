@@ -2,14 +2,14 @@ Welcome to the mit_cloud_devops wiki!
 
 Here I will collect my notes on the course. It's composed of 8 modules, so I'll create one wiki page each.
 
-1. [Module 1](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-1-%E2%80%90-Cloud) - Cloud
-1. [Module 2](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-2-%E2%80%90-Web-computing) - Web computing and Node.js
-1. [Module 3](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-3-%E2%80%90-Containers-and-PKI) - Containers and PKI
-1. [Module 4](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-4-%E2%80%90-DevOps) - DevOps
-1. Module 5
-1. Module 6
-1. Module 7
-1. Module 8
+- [Module 1](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-1-%E2%80%90-Cloud) - Cloud
+- [Module 2](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-2-%E2%80%90-Web-computing) - Web computing and Node.js
+- [Module 3](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-3-%E2%80%90-Containers-and-PKI) - Containers and PKI
+- [Module 4](https://github.com/simoneghezzi/mit_cloud_devops/wiki/Module-4-%E2%80%90-DevOps) - DevOps
+- [Module 5](https://github.com/simoneghezzi/mit_cloud_devops/wiki#:~:text=Module%205%20%E2%80%90%20case%20studies)
+- [Module 6](https://github.com/simoneghezzi/mit_cloud_devops/wiki#:~:text=Module%206%20%E2%80%90%20Serverless%20and%20Microservices)
+- Module 7
+- Module 8
 
 
 
