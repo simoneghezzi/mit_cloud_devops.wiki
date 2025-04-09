@@ -1,4 +1,4 @@
-Half of the Fortune 500 companies in 2000, do not exist today. This has never happened in modern history. 
+Half of the Fortune 500 companies in 2000, do not exist today. This has never happened in modern history.  
 MIT believes that modern companies need to change what they are optimizing for, which is not efficiency, but the ability to steer quickly, following the rapidly changing customer landscape.  
 In the same way as the OODA loop recognized that you don't need the best plane to win battles, but the one that allowed you to decide and act faster.  
 And while the Agile movement also believes in rapid iteration (= faster OODA loops) rather than efficiency, the New Agile envisioned by MIT is all focused on extending the scope of the OODA, which is what DevOps does.  
