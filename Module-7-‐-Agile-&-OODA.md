@@ -47,6 +47,79 @@ Another element is the company's culture: there's nothing you can buy to fix tha
 
 
 
+Below a quick recap of lean manufactoring principles:
+
+# 🧱 Key Elements of Lean Manufacturing
+
+Lean Manufacturing is a systematic method for minimizing waste without sacrificing productivity. Originating from the Toyota Production System, it's all about creating **more value with fewer resources**.
+
+## 1. **Value**
+- Defined from the **customer’s perspective**
+- Focus is on what the customer is **willing to pay for**
+- Everything else is considered **waste**
+
+## 2. **Value Stream**
+- The **entire flow** of a product’s life cycle — from raw materials to delivery
+- Analyze every step to identify and **eliminate non-value-adding activities**
+
+## 3. **Flow**
+- Ensure that the product **flows smoothly** through production **without interruptions, delays, or bottlenecks**
+- Requires the elimination of **batching**, waiting, and unnecessary movement
+
+## 4. **Pull**
+- Produce **only what is needed, when it is needed, and in the amount needed**
+- Driven by **customer demand** — not forecasts
+
+## 5. **Perfection (Continuous Improvement / Kaizen)**
+- Lean is **never “done”**
+- Constant efforts to improve productivity, quality, and delivery
+- Small, incremental changes over time lead to big improvements
+
+---
+
+## 🔍 Supporting Principles and Tools
+
+| Tool / Concept         | Purpose                                                      |
+|------------------------|--------------------------------------------------------------|
+| **5S**                 | Workplace organization: Sort, Set in order, Shine, Standardize, Sustain |
+| **Kaizen**             | Continuous, incremental improvement                          |
+| **Kanban**             | Visual signaling system to control flow and limit WIP        |
+| **Just-In-Time (JIT)** | Receive goods only when needed, reducing inventory costs     |
+| **Poka-Yoke**          | Error-proofing systems to prevent mistakes                   |
+| **Standard Work**      | Defining the best known way to perform a process             |
+| **Andon**              | Visual system to signal problems in real time                |
+| **Heijunka**           | Production leveling to reduce variation                      |
+| **TPM**                | Total Productive Maintenance – keep equipment in optimal condition |
+
+---
+
+## 🛠️ Types of Waste (Muda)
+
+Lean targets **7 (or 8)** types of waste:
+
+1. **Overproduction** – Making more than needed  
+2. **Waiting** – Idle time due to delays  
+3. **Transport** – Unnecessary movement of products  
+4. **Extra Processing** – Doing more than required  
+5. **Inventory** – Excess materials or products  
+6. **Motion** – Unnecessary movement by people  
+7. **Defects** – Rework or scrap  
+8. **Underutilized talent** *(optional)* – Not using employees’ full potential
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
