@@ -7,7 +7,9 @@
 
 The Cloud provider runs the server for you and dynamically manages the allocation of machine resources, i.e. scaling up or down, patching, etc. The code is typically run inside **stateless containers**; These containers are in charge of HTTP requests, database events, monitoring, updating, etc. We normally talk about the serverless model as 'Functions as a Service" or **FaaS**. This is because the code that is sent to the Cloud provider, pending execution, is sent in the form of a function.
 
-Serverless allows you to focus on the logic. Pay per use, no charges when the function is not triggered. You literally don't see the server.    
+Serverless allows you to focus on the logic. Pay per use, no charges when the function is not triggered. This is an incredible pricing, which was thought to make profit for Amazon omnly when you scale, so you can build prototypes incredibly fast, almost for free. You literally don't see the server.    
+The recommendation from Adrian Cockcroft, Netflix CTO, is to go serverless first, and then re-build in containers whatever doesn't work well in serverlessm typically applications that require persistent memory and CPU intense applications.  
+
 Examples of serverless applications are storage (i.e. S3 to serve a statis website is a serverless application), chatbots, natural language processing, image recognition, databases (i.e. Google Firebase), API gateways, IAM services, messaging services and (Lambda) functions.
 Note how a server can be a database server, too.
 Stateless means that the function has no memory of past events, it's like running and taking all the inputs that it needs in that moment, and then forgets until the next event.
