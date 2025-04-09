@@ -1,10 +1,9 @@
 ### Serverless
 
-In the beginning, it was big computers on premises running a monolothic application.  
-Then came virtual machines, still monolithic but more portable.  
-Then came microservices: the steps can run on separate machines, typically containers, and talk via API with one another.  
-Serverless is one more step forward, to the point of a single function per machine. A machine that you don't have to manage.
-It kind of solves the problem of "can my code run on your machine" by moving even that code to the cloud. i.e. you can take your python code and make it available to the world via API.  
+- In the beginning, it was big computers on premises running a monolothic application.  
+- Then came virtual machines, still monolithic but more portable.  
+- Then came microservices: the steps can run on separate machines, typically containers, and talk via API with one another.  
+- Serverless is one more step forward, to the point of a single function per machine. A machine that you don't have to manage. It kind of solves the problem of "can my code run on your machine" by moving even that code to the cloud. i.e. you can take your python code and make it available to the world via API.  
 
 The Cloud provider runs the server for you and dynamically manages the allocation of machine resources, i.e. scaling up or down, patching, etc. The code is typically run inside **stateless containers**; These containers are in charge of HTTP requests, database events, monitoring, updating, etc. We normally talk about the serverless model as 'Functions as a Service" or **FaaS**. This is because the code that is sent to the Cloud provider, pending execution, is sent in the form of a function.
 
