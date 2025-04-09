@@ -1,4 +1,4 @@
-Half of the Fortune 500 companies in 2000, do not exist today. This has never happened in modern history.  
+Half of the Fortune 500 companies in 2000, do not exist today. This has never happened in modern history. 
 MIT believes that modern companies need to change what they are optimizing for, which is not efficiency, but the ability to steer quickly, following the rapidly changing customer landscape.  
 In the same way as the OODA loop recognized that you don't need the best plane to win battles, but the one that allowed you to decide and act faster.  
 And while the Agile movement also believes in rapid iteration (= faster OODA loops) rather than efficiency, the New Agile envisioned by MIT is all focused on extending the scope of the OODA, which is what DevOps does.  
@@ -48,9 +48,12 @@ Another element is the company's culture: there's nothing you can buy to fix tha
 ***
 ***
 
-
-
-
+A minimalistic history of manufactoring, from Ford to DevOps:
+Ford (based on Taylor) de-composes and codifies complex tasks, turning them into specialized, repeatable and measurable ones. Goal is efficiency.
+John Boyd (OODA loop) observes how air fights are won not by the best aircraft or pilot, but by the aircraft that allows the pilot to learn faster through short feedback loops. 
+Lean manufacturing (based on Toyota and Deming) introduces OODA loops and an end-to-end view of quality, to manufactoring. Goal is value for the customer, the rest is waste.
+Agile is an implementation of Lean to software development. Introduces the Product owner as a proxy for the customer. Goal is value for customers with evolving needs.
+DevOps is a sort of Agile 2.0, made possible by the cloud, containers and IoT: software development and operations merge and the feedback loop with the product owner is replaced by data coming directly from the product itself being used.   
 
 
 
