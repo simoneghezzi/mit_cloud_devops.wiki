@@ -43,6 +43,10 @@ There is a debate around which of the 2 architectures is better.
 The recommendation from Adrian Cockcroft, Netflix CTO, is to **go serverless first, and re-build in containers what doesn't work well in serverless**, typically applications that require persistent memory and CPU intense applications.   
   
 Here are the key reads on the topic:
+- domain driven design is about Conway's law, align software architecture to business architecture
+- the elevator is about communicating at different levels
+- team topologies is also about how to organize teams devops way
+- the last one is about wardley mapping, which allows you to anticipate trends
   
 <img width="882" alt="image" src="https://github.com/user-attachments/assets/c5df65b6-1cf1-452d-8d30-9409ee58fe20" />
   
