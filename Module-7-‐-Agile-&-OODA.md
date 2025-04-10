@@ -37,6 +37,9 @@ Maybe the thing is that people should have the ability to change processes, not 
 On the other side, if you see process as stuff you accumulate in the cellar, as years go by, you can imagine that an older company might accumulate e lot of processes and not all of them are reviewed regularly.
   
 Another element is the company's culture: there's nothing you can buy to fix that, you need to empower people down the chain and implement checks to make sure they perform well. You can have great talent and technology, if you have 5 levels of approval to make a decision, you are not Agile.  
+
+Note that **DevOps only work when developers have the skills to do Ops**: check this article for details ([who should write the Terraform?](https://zwischenzugs.com/2022/08/08/who-should-write-the-terraform/)).  
+Otherwise all you get is chaos.
   
   
 ***
