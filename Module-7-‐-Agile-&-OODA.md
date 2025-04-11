@@ -50,13 +50,17 @@ Otherwise all you get is chaos.
 ***
   
   
-### A minimalistic history of manufactoring, from Ford to DevOps:  
+### A minimalistic history of manufacturing, from Ford to DevOps:  
 - **Ford** (based on Taylor) de-composes and codifies complex tasks, turning them into specialized, repeatable and measurable ones. Goal is efficiency.  
 - **John Boyd** (OODA loop) observes how air fights are won not by the best aircraft or pilot, but by the aircraft that allows the pilot to learn faster through short feedback loops.   
 - **Lean manufacturing** (based on Toyota and Deming) introduces OODA loops and an end-to-end view of quality, to manufactoring. Goal is value for the customer, the rest is waste.  
 - **Agile** is an implementation of Lean to software development. Introduces the Product owner as a proxy for the customer. Goal is value for customers with evolving needs.  
 - **DevOps** is a sort of Agile 2.0, made possible by the cloud, containers and IoT: software development and operations merge and the feedback loop with the product owner is replaced by data coming directly from the product itself being used.     
 
+The things that seem holding the proof of time (from Lean to today):
+1 - putting people with different competences and responsibilities, to collaborate in the same room (or Zoom)
+2 - give the key processes a fast feedback loop, so that corrections can be done quickly and learning can happen at a reasobable cost
+3 - systems thinking: exiting from narrow frameworks and watching the end-to-end value chain
 
 
 
