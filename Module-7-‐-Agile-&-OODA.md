@@ -6,6 +6,7 @@ And while the Agile movement also believes in rapid iteration (= faster OODA loo
 
 Chris Pinkham, one of the people who built EC2, stated "You can legislate failure, focus on fast detection and response".
 This is the key principle of the OODA loop, applied to life. Failure happens, the key is to speed up the feedback loop, and ideally make it less expensive as possible, so that people and teams learn to avoid it. That's why monitoring is important, and also chaos engineering.
+Another way to learn faster is called stigmergy: leaving a trail of what you've learned for others to follow. **Make a quick video, one or 2 minutes, low quality**.
   
 Note how Lean and Agile are based on the OODA loop, because Boyd saw it as an individual activity, while Lean and Agile took this mentality to the team, and introduced cross-functional teams with high bandwidth of communication, access to all information, abandoning the principle of need-to-know only, and finally, with a spirit of collaboration and continuous learning.
     
