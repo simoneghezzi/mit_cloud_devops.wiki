@@ -3,6 +3,9 @@ MIT believes that modern companies need to change what they are optimizing for, 
   
 In the same way as the OODA loop recognized that you don't need the best plane to win battles, but the one that allowed you to decide and act faster.  
 And while the Agile movement also believes in rapid iteration (= faster OODA loops) rather than efficiency, the New Agile envisioned by MIT is all focused on extending the scope of the OODA, which is what DevOps does.  
+
+Chris Pinkham, one of the people who built EC2, stated "You can legislate failure, focus on fast detection and response".
+This is the key principle of the OODA loop, applied to life. Failure happens, the key is to speed up the feedback loop, and ideally make it less expensive as possible, so that people and teams learn to avoid it. That's why monitoring is important, and also chaos engineering.
   
 Note how Lean and Agile are based on the OODA loop, because Boyd saw it as an individual activity, while Lean and Agile took this mentality to the team, and introduced cross-functional teams with high bandwidth of communication, access to all information, abandoning the principle of need-to-know only, and finally, with a spirit of collaboration and continuous learning.
     
