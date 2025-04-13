@@ -32,9 +32,9 @@ Microservices are an architectural style and not a specification, so the definit
 The monolithic systems such as SAP or Oracle require dozens or hundreds of people to make changes, migrate, update.
 What happened around 2010 is that companies started to break down those systems into pieces and bring them into the cloud, with services and serverless functions bringing traffic through those services.
 
-The goal of microservices is to split a monolith that has become too complex to replace, to understand, to manage.
-So the goal is not to make it as granular as possible, but to make it into pieces that are small enough to be easily understood.
-Every of such pieces tends to grow in size over time, so it-s a bit like gardening, or like managing eBay-s category structure> as they become to big, you split, while if pieces become smaller, you aggregate.
+The goal of microservices is **to split a monolyth** that has become too complex to replace, to understand, to manage.
+So **the goal is not to make it as granular as possible, but to make it into pieces that are small enough to be easily understood**.
+Every of such pieces tends to grow in size over time, so it's a bit like gardening, or like managing eBay's category structure: as they become to big, you split, while if pieces become smaller, you aggregate.
 The reason is that communication across services also has a cost of complexity, so you don't want too many hops.
 The goal is to balance speed and security: have more speed while not having more failures in production.
 This balance varies a lot between a streaming service and a hospital, so the 2 companies will make very different choices implementing microservices.
