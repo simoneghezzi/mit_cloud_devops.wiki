@@ -9,7 +9,7 @@ The Cloud provider runs the server for you and dynamically manages the allocatio
 
 Serverless allows you to focus on the logic. Pay per use, no charges when the function is not triggered. This is an incredible pricing, which was thought to make profit for Amazon only when you scale, so you can build prototypes incredibly fast, almost for free. You literally don't see the server.    
   
-Examples of serverless applications are storage (i.e. S3 to serve a statis website is a serverless application), chatbots, natural language processing, image recognition, databases (i.e. Google Firebase), API gateways, IAM services, messaging services and (Lambda) functions.
+Examples of serverless applications are storage (i.e. S3 to serve a statis website), chatbots, natural language processing, image recognition, databases (i.e. Dynamo DB, Google Firebase), API gateways, IAM services, messaging services (Kinesis) and (Lambda) functions.
 Note how a server can be a database server, too.
 Stateless means that the function has no memory of past events, it's like running and taking all the inputs that it needs in that moment, and then forgets until the next event.
 
