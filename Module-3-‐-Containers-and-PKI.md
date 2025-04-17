@@ -64,7 +64,7 @@ Then, you can simply download the database image together with your image, netwo
 The rule is **one process per container**.
 
 docker-compose is enough usually up to 10 containers or for local projects.
-kubernetes is needed in the cloud when you have more than 10 containers. Kubernetes offers scaling, load balancing, auto-restart in case of failur, and more.
+kubernetes is needed in the cloud, or on prem when you have more than 10 containers. Kubernetes offers scaling, load balancing, auto-restart in case of failure, and more.
 
 
 ***
