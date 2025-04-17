@@ -68,10 +68,10 @@ I've started assuming that DevOps is better than Ford, because everything can on
 However, the more I read about those methods, the more I see that:
 
 1 - the principles are always the same, only the available technology is different:
- - Design thinking = listen to the customer
- - Systems thinking = look at the end-to-end process
- - Fast feedback loops = monitoring and minimizing slow dependencies
- - Intense cross-functional collaboration = put different functions in the same room as much as needed, with clear ownership and decision power on that process
+ - **Design thinking** = listen to the customer
+ - **Systems thinking** = look at the end-to-end process
+ - **Fast OODA loops and continuous learning** = monitoring and minimizing slow dependencies
+ - **Intense cross-functional collaboration** = put different functions in the same room as much as needed, with clear ownership and decision power on that process
 
 2 - the method was not the point:
 the reasons why Ford, Toyota, Amazon and Netflix succeeded, was maybe not caused by the methods, but by having enough people in the company, at all levels, with the right skills and the right talent to solve the problem they were facing.
