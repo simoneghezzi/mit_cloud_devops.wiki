@@ -17,7 +17,7 @@ The new system also uses SQL server, but still requires migration and several ch
     - new requests typically wait weeks to months
  
 
-Solution
+### Solution  
 Regarding problem 1, Dev team should support the Ops team, i.e. taking some of the following actions:
 
 1. Put all code and most knowledge on GitLab
