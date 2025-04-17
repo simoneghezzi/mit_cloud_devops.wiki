@@ -15,7 +15,7 @@ In terms of **change management**, there is no fixed path to move to the cloud; 
 3. **Migration**: now that most of the organization is convinced, that some business units are fully on the cloud, and you have cost and ROI figures based on concrete business cases, you start moving most of your infrastructure to the cloud.  
   
     Here you have several approaches:  
-    - **Rehost**: use the hardware in the cloud and keep everything else the same. Most common first step  
+    - **Rehost** or **lift & shift**: use the hardware in the cloud and keep everything else the same. Most common first step  
     - **Replatform**: rehost + maybe change one or 2 tools, i.e. replace the database with one offered in the cloud  
     - **Repurchase (drop and shop)**: change your tools with available options in the cloud; like replatform, multiple times, still easy and gives some more modern stack  
     - **Refactor / Rearchitect**: the most difficult, done by Netflix, who i.e. made the ERP into pieces and replaced it with a more granular architecture  
