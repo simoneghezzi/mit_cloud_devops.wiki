@@ -75,16 +75,7 @@ kubernetes is needed in the cloud, or on prem when you have more than 10 contain
 It is one method used when 2 machines interact with each other.
 The public key is known by anyone. The private key you keep it secret.
 If one key encrypts, only the other one decripts, and vice-versa. the same key cannot decript a message that it has encrypted.
-
-The method of public key and private key makes two jobs essentially:
-- one is to encrypt a message
-- the other one is a digital signature
-This major differ in the way public and private key are used.  
-- Suppose that you want to **encrypt a message**: you ask the counterpart to send you her public key and you will use it to encrypt the message. Then the other part will be the only one who can decrypt the message using their private key.  
-- On the other side, if you want to produce a **digital signature**, you give your public key to the counterpart who will need to verify your digital signature and you use your private key to digitally sign the document. Everybody (even an attacker) will be able to verify that **the signature is yours** because it can only be opened with your public key, and also that **the document has not been changed** since, because it act like is a hash of the document so they will hash their own document and verify their hashing is the same as yours.
-So in this case the hashing is also a form of encryption: an attacker can see the hashed document, but cannot read the original document.
-
-
+  
 The method of using **a public key and a private key** serves two main purposes:
 
 - One is to **encrypt a message**
