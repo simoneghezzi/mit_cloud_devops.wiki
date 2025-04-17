@@ -37,9 +37,9 @@ Monolith first is still a frequent recommendation: build it first, and then spli
 So **the goal is not to make it as granular as possible, but to make it into pieces that are small enough to be easily understood**.
 Every of such pieces tends to grow in size over time, so it's a bit like gardening, or like managing eBay's category structure: as they become to big, you split, while if pieces become smaller, you aggregate.
 The reason is that communication across services also has a cost of complexity, so you don't want too many hops.
-The goal is to balance speed and security: have more speed while not having more failures in production.
+The goal is to **balance speed and security**: have more speed while not having more failures in production.
 This balance varies a lot between a streaming service and a hospital, so the 2 companies will make very different choices implementing microservices.
-Another goal of microservices is to minimize the deployment of code that hasn't changes.
+Another goal of microservices is to **minimize the deployment of code that hasn't changed**.
 So you build the pieces (= the services) following the domain driven design, and the size depends on the complexity of each service.
   
 The important thing to understand them, is that **microservices mimic the internet: small pieces loosely joint**. it's a very successful, de-centralized system.
