@@ -56,17 +56,29 @@ Otherwise all you get is chaos.
 ***
   
   
-### A minimalistic history of manufacturing, from Ford to DevOps:  
-- **Ford** (based on Taylor) de-composes and codifies complex tasks, turning them into specialized, repeatable and measurable ones. Goal is efficiency.  
-- **John Boyd** (OODA loop) observes how air fights are won not by the best aircraft or pilot, but by the aircraft that allows the pilot to learn faster through short feedback loops.   
-- **Lean manufacturing** (based on Toyota and Deming) introduces OODA loops and an end-to-end view of quality, to manufactoring. Goal is value for the customer, the rest is waste.  
-- **Agile** is an implementation of Lean to software development. Introduces the Product owner as a proxy for the customer. Goal is value for customers with evolving needs.  
-- **DevOps** is a sort of Agile 2.0, made possible by the cloud, containers and IoT: software development and operations merge and the feedback loop with the product owner is replaced by data coming directly from the product itself being used.     
+### My [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7315825141941194752/) post, from Ford to DevOps:  
+From Ford to DevOps, trying to get the essence and remove the hype:  
+  
+- Ford (based on Taylor) starts with a defined product in mind (great design thinking, distilling from faster horses to a car!), de-composes and codifies the complex tasks that build it, turning them into specialized, repeatable and measurable ones. This is a one-time exercise, not continuous learning, performed by managers, not workers, at the level of the single step in the process, not end-to-end, but enough to be incredibly successful at the time. 
+- Afred Sloan adds some basic communication with the customer. 
+- Lean manufacturing (based on Toyota and Deming) introduces continuous learning to the factory floor, to the workers, adds systems thinking, or a end-to-end view of the production process. So it pushes thinking and collaboration down in the hierarchy. 
+- Agile and DevOps try to migrate Lean from building hardware to building software: develop the product in small batches (sprints or CI/CD) and after each one, get feedback from the customer (product owner or IoT, data from the product itself). DevOps corrects a major error in Agile, identifying the end-to-end process as from requirement to deployment. 
+ 
+I've started assuming that DevOps is better than Ford, because everything can only get better with time.
+However, the more I read about those methods, the more I see that:
 
-The things that seem holding the proof of time (from Lean to today):
-1 - putting people with different competences and responsibilities, to collaborate in the same room (or Zoom)
-2 - give the key processes a fast feedback loop, so that corrections can be done quickly and learning can happen at a reasobable cost
-3 - systems thinking: exiting from narrow frameworks and watching the end-to-end value chain
+1 - the principles are always the same, only the available technology is different:
+ - Design thinking = listen to the customer
+ - Systems thinking = look at the end-to-end process
+ - Fast feedback loops = monitoring and minimizing slow dependencies
+ - Intense cross-functional collaboration = put different functions in the same room as much as needed, with clear ownership and decision power on that process
+
+2 - the method was not the point:
+the reasons why Ford, Toyota, Amazon and Netflix succeeded, was maybe not caused by the methods, but by having enough people in the company, at all levels, with the right skills and the right talent to solve the problem they were facing.
+Systems thinking, continuous learning and cross-functional teams were common to all of these, and yes, Ford was probably using most of them 100 years ago, before they were called like this.
+
+So what can I do? 
+Build what I care about, what is in my reach and has value for the company, for me, for my team, for my community; search for the same, done by others. And maybe one in 100 will spark some fire. Otherwise, don't blame others if they don't do what I'm not doing in the first place.
 
 
 
