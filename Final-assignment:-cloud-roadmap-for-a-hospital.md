@@ -1,15 +1,19 @@
 ### Background
 
-Working as data engineer in the DWH team in a large Swiss hospital.  
-Hospital recently replaced 50+ systems with a large EHR monolith.  
-DWH runs on-prem, using SQL server; ETL consists of a bunch of SSIS scripts.  
-The new system also uses SQL server, but still requires migration and several changes to the DWH architecture.  
-Over the years, the Dev team has created a few dozens SQL snippets, shared among the team, that help solve the most frequent SQL requests.  
+Working as data engineer in the DWH team in a large Swiss hospital, employing ~11.000 people.
+There is a technology department, and part of it is the data team, composed of 2 sepatrate teams, Dev and Ops; the 2 teams are responsible for all insights and data deliveries for the hospital personnel, as well as research projects conducted from external entities.   
+Over the years, the Dev team has created a few dozens SQL snippets, shared among the team, that help solve the most frequent SQL requests.
+This is the major data knowledge base available in the hospital. Most of the remaining knowledge is in the heads of its employees, and not written anywhere.
+    
+The DWH runs on-prem, using SQL server; ETL consists of a bunch of SSIS scripts and currently takes 10 hours every day to run.  
+The hospital recently replaced 50+ systems with a large EHR monolith.  
+The new system also uses SQL server for DWH, however, a huge data migration is underway, involving several changes to the DWH architecture.  
+  
   
 ### Problems
 
 1. Ops is struggling to keep the datawarehouse stable
-    - ETL takes 12 hours
+    - ETL takes 10 hours
     - frequent errors, normally fixed within hours
     - migration to new system adds to an already excessive workload
     - deployment requests from the dev team take weeks to months: requests are sent to a DL with the new code attached. Tests or error handling are in principle required, but nobody respects it; no SLA and poor feedback from Ops.
