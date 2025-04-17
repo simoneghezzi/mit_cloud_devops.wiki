@@ -10,7 +10,7 @@ This is an innovation compared to Ford's approach to tasks, because **Ford was d
 In the same way as the OODA loop recognized that you don't need the best plane to win battles, but the one that allowed you to decide and act faster.  
 And while the Agile movement also believes in rapid iteration (= faster OODA loops) rather than efficiency, the New Agile envisioned by MIT is all focused on extending the scope of the OODA, which is what DevOps does.  
 
-Chris Pinkham, one of the people who built EC2, stated "You can't legislate failure, focus on fast detection and response".
+Chris Pinkham, one of the people who built EC2, stated "**You can't legislate failure, focus on fast detection and response**".
 This is the key principle of the OODA loop, applied to life. Failure happens, the key is to speed up the feedback loop, and ideally make it less expensive as possible, so that people and teams learn to avoid it. That's why monitoring is important, and also chaos engineering.
 Another way to learn faster is called stigmergy: leaving a trail of what you've learned for others to follow. **Make a quick video, one or 2 minutes, low quality**.
   
