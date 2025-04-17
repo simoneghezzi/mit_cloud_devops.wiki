@@ -1,6 +1,12 @@
 Half of the Fortune 500 companies in 2000, do not exist today. This has never happened in modern history.  
 MIT believes that modern companies need to change what they are optimizing for, which is not efficiency, but the ability to steer quickly, following the rapidly changing customer landscape.  
   
+### John Boyd and the OODA Loop
+One component of the Toyota production system and the japanese total quality management was inspired by an American statistician, William Edwards Deming.  
+Deming introduced the concept of Plan-Do-Check-Act which is the foundational iteration process that makes the Kaizen, continuous improvement, happen.
+This cycle was inspired by the OODA loop from US military pilot John Boyd. He studied performance of the F86 compared to the MIG in the Korean was, and concluded that despite the MIG being a much better fighter jet, the kill ratio was 10x better for the F86, mainly because the F86 had hydraulic steering and better visibility, and those 2 factors allowed the pilot to get feedback faster.
+This is an innovation compared to Ford's approach to tasks, because **Ford was doing it one time only **, while here it becomes a continuous effort, and moreover, managed by the worker directly.   
+
 In the same way as the OODA loop recognized that you don't need the best plane to win battles, but the one that allowed you to decide and act faster.  
 And while the Agile movement also believes in rapid iteration (= faster OODA loops) rather than efficiency, the New Agile envisioned by MIT is all focused on extending the scope of the OODA, which is what DevOps does.  
 
