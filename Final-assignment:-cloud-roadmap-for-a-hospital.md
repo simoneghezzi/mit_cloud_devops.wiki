@@ -1,7 +1,12 @@
+
+![image](https://github.com/user-attachments/assets/5ad36233-fbb4-4250-8174-9ed2d2eba3a1)
+
+
+
 ### Background
 
-Working as data engineer in the DWH team in a large Swiss hospital, employing ~11.000 people.
-There is a technology department, and part of it is the data team, composed of 2 sepatrate teams, Dev and Ops; the 2 teams are responsible for all insights and data deliveries for the hospital personnel, as well as research projects conducted from external entities.   
+This is the case of a Swiss university hospital, employing ~11.000 people.
+There is a technology department, and part of it is the data team, composed of 2 separate teams, Dev and Ops; the 2 teams are responsible for all insights and data deliveries for the hospital personnel, as well as research projects conducted from external entities.   
 Over the years, the Dev team has created a few dozens SQL snippets, shared among the team, that help solve the most frequent SQL requests.
 This is the major data knowledge base available in the hospital. Most of the remaining knowledge is in the heads of its employees, and not written anywhere.
     
