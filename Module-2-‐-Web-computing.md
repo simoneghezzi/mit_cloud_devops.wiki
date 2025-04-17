@@ -3,7 +3,7 @@
 IoT started to track supply chain, and used dedicated protocols such as MQTT.  
 It later simplified by using HTTP GET and POST calls, and JSON files, that the server can collect and the browser could read through APIs.
 
-**Syncronous vs asyncronous**: it refers to the sequentiality vs. parallel execution of tasks, not the latency: in sync, an application, i.e. the web server, waits for the response completion from another machine before making another request. in async, the client can send multiple requestsn to different servers at the same time.
+**Syncronous vs asyncronous**: it refers to the sequentiality vs. parallel execution of tasks, not the latency: in sync, an application, i.e. the web server, waits for the response completion from another machine before making another request. in async, the client can send multiple requests to different servers at the same time.
 
 3 revolutiorary technologies gave birth to modern programming and the cloud:
 - **cross machine computation**: started as Google introduced horizontal scaling of machines; more machines needed to collaborate; also Amazon started working with APIs across the company systems.
