@@ -59,10 +59,10 @@ Otherwise all you get is chaos.
 ### My [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7315825141941194752/) post, from Ford to DevOps:  
 From Ford to DevOps, trying to get the essence and remove the hype:  
   
-- Ford (based on Taylor) starts with a defined product in mind (great design thinking, distilling from faster horses to a car!), de-composes and codifies the complex tasks that build it, turning them into specialized, repeatable and measurable ones. This is a one-time exercise, not continuous learning, performed by managers, not workers, at the level of the single step in the process, not end-to-end, but enough to be incredibly successful at the time. 
-- Afred Sloan adds some basic communication with the customer. 
-- Lean manufacturing (based on Toyota and Deming) introduces continuous learning to the factory floor, to the workers, adds systems thinking, or a end-to-end view of the production process. So it pushes thinking and collaboration down in the hierarchy. 
-- Agile and DevOps try to migrate Lean from building hardware to building software: develop the product in small batches (sprints or CI/CD) and after each one, get feedback from the customer (product owner or IoT, data from the product itself). DevOps corrects a major error in Agile, identifying the end-to-end process as from requirement to deployment. 
+- **Ford** (based on Taylor) starts with a defined product in mind (great design thinking, distilling from faster horses to a car!), de-composes and codifies the complex tasks that build it, turning them into specialized, repeatable and measurable ones. This is a one-time exercise, not continuous learning, performed by managers, not workers, at the level of the single step in the process, not end-to-end, but enough to be incredibly successful at the time. 
+- Afred **Sloan** adds some basic communication with the customer. 
+- **Lean** manufacturing (based on Toyota and Deming) introduces continuous learning to the factory floor, to the workers, adds systems thinking, or a end-to-end view of the production process. So it pushes thinking and collaboration down in the hierarchy. 
+- **Agile** and **DevOps** try to migrate Lean from building hardware to building software: develop the product in small batches (sprints or CI/CD) and after each one, get feedback from the customer (product owner or IoT, data from the product itself). DevOps corrects a major error in Agile, identifying the end-to-end process as from requirement to deployment (as opposed to requirement to developement). 
  
 I've started assuming that DevOps is better than Ford, because everything can only get better with time.
 However, the more I read about those methods, the more I see that:
