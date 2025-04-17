@@ -24,7 +24,7 @@ Regarding problem 1, Dev team should support the Ops team, i.e. taking some of t
     - make code easily available/findable
     - change requests to Ops team go through GitLab merge requests
     - knowledge base on GitLab, eventually reference Sharepoint or other sources when needed 
-2. Have Devs and Ops jointly go through all SSIS jobs, making sure each job is tested, has error handling and respects naming convention.
+2. Have Devs and Ops jointly go through all SSIS jobs, making sure each job is tested, has error handling and respects naming convention. This should reduce the errors. Then, establish a process that each merge request is only accepted when the code passes the tests needed in regard to working properly with real data, handling errors properly, and respecting the naming convention.
 3. If compliant with healthcare regulations, migrate to the cloud, parallelize ETL tasks to reduce ETL time from 12 hours to ~2 hours.
 4. Once the cloud migration is finished, evaluate migrating from SQL server to a cloud based DWH such as Snowflake, Databricks or Amazon Aurora.
 
