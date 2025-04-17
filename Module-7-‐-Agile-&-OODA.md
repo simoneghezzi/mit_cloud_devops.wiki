@@ -56,7 +56,7 @@ Otherwise all you get is chaos.
 ***
   
   
-### My [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7315825141941194752/) post, from Ford to DevOps:  
+### My [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7315825141941194752/) post:  
 From Ford to DevOps, trying to get the essence and remove the hype:  
   
 - **Ford** (based on Taylor) starts with a defined product in mind (great design thinking, distilling from faster horses to a car!), de-composes and codifies the complex tasks that build it, turning them into specialized, repeatable and measurable ones. This is a one-time exercise, not continuous learning, performed by managers, not workers, at the level of the single step in the process, not end-to-end, but enough to be incredibly successful at the time. 
