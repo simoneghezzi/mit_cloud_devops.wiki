@@ -12,6 +12,7 @@ Over the years, the Dev team has created a few dozens SQL snippets, shared among
     - ETL takes 12 hours
     - frequent errors, normally fixed within hours
     - migration to new system adds to an already excessive workload
+    - deployment requests from the dev team take weeks to months: requests are sent to a DL with the new code attached. Tests or error handling are in principle required, but nobody respects it; no SLA and poor feedback from Ops.
 
 2. Devs overloaded with requests:
     - difficult communication with medical teams, skillset very far from each other
