@@ -4,6 +4,7 @@ Working as data engineer in the DWH team in a large Swiss hospital.
 Hospital recently replaced 50+ systems with a large EHR monolith.
 DWH runs on-prem, using SQL server; ETL consists of a bunch of SSIS scripts.
 The new system also uses SQL server, but still requires migration and several changes to the DWH architecture.
+Over the years, the Dev team has created a few dozens SQL snippets, shared among the team, that help solve the most frequent SQL requests.
 
 ### Problems
 
@@ -15,6 +16,7 @@ The new system also uses SQL server, but still requires migration and several ch
 2. Devs overloaded with requests:
     - difficult communication with medical teams, skillset very far from each other
     - new requests typically wait weeks to months
+    - Data is often difficult to find, especially data coming from SAP, due to lack of proper documentation
  
 
 ### Solution  
@@ -29,6 +31,6 @@ Regarding problem 1, Dev team should support the Ops team, i.e. taking some of t
 4. Once the cloud migration is finished, evaluate migrating from SQL server to a cloud based DWH such as Snowflake, Databricks or Amazon Aurora.
 
 Regarding problem 2:  
-5. Build a knowledge base of SQL snippets, to share frequently used code among the dev team  
+5. Continue developing the knowledge base of SQL snippets to include the new system, to share frequently used code among the dev team  
 6. Build a data catalog for the SAP based part of the DWH (still missing)  
 
