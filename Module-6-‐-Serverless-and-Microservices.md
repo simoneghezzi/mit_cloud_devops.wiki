@@ -48,6 +48,7 @@ Another important point is that each microservice is a separate machine and has 
 Share nothing, keep the microservices independent.
 Deploy not in VMs but in containers, ideally on separate machines in the cloud, otherwise fine on the same machine, you have a single point of failure but still manage the services independently.
 If you manage to be stateless, this allows you to auto-scale up and down easily.  
+However, stateless services (serverless or microservices) still need some sort of memory, in which case it is typical that more services share a database. here the key is to have replicas of the database, so that if it fails, doesn't cancel the memory of a bunch of services relying on it.
 
 There is a debate around which of the 2 architectures is better.  
 The recommendation from Adrian Cockcroft, Netflix CTO, is to **go serverless first, and re-build in containers what doesn't work well in serverless**, typically applications that require persistent memory and CPU intense applications.   
