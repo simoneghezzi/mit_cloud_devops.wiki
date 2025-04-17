@@ -1,11 +1,11 @@
 ### Background
 
-Working as data engineer in the DWH team in a large Swiss hospital.
-Hospital recently replaced 50+ systems with a large EHR monolith.
-DWH runs on-prem, using SQL server; ETL consists of a bunch of SSIS scripts.
-The new system also uses SQL server, but still requires migration and several changes to the DWH architecture.
-Over the years, the Dev team has created a few dozens SQL snippets, shared among the team, that help solve the most frequent SQL requests.
-
+Working as data engineer in the DWH team in a large Swiss hospital.  
+Hospital recently replaced 50+ systems with a large EHR monolith.  
+DWH runs on-prem, using SQL server; ETL consists of a bunch of SSIS scripts.  
+The new system also uses SQL server, but still requires migration and several changes to the DWH architecture.  
+Over the years, the Dev team has created a few dozens SQL snippets, shared among the team, that help solve the most frequent SQL requests.  
+  
 ### Problems
 
 1. Ops is struggling to keep the datawarehouse stable
