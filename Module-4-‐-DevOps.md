@@ -11,13 +11,13 @@ The spirit is that
 4. this simpler product is easier to mantain and update
 
 This is the [video](https://www.youtube.com/watch?v=LdOe18KhtT4) where devops was introduced by 2 engineers at Flickr.  
+  
 Reference books:  
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/09d049e3-7100-4a6a-b692-1a72d3bb8f9b" />  
   
 DevOps goals:  
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/a7134e95-a109-4e1f-8dc5-f77ae5a7b77c" />  
-
-
+  
 DevOps typically involves the adoption of Cloud computing (i.e. to provision infrastructure, test or easily monitor a software), but it also involves organizational restructuring, software architecting changes (loosely coupled microservices), recognizing testing (for functionality and security) and the **test code as part of the product**, and building in self-monitoring capabilities.
 A lot has to do with the company culture, where management needs to push decisions down and that can be difficult to accept and to trust.
 Here a famous [deck](https://www.eosworldwide.com/blog/103242-eos-netflix-culture-deck) of Netflix on company culture
