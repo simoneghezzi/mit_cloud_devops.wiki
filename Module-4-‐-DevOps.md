@@ -23,21 +23,20 @@ A lot has to do with the company culture, where management needs to push decisio
 Here a famous [deck](https://www.eosworldwide.com/blog/103242-eos-netflix-culture-deck) of Netflix on company culture
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/45787892-79e9-44ba-94e6-201e54b22fb5" />
-
-DevOps has its roots:
+  
+DevOps has its roots:  
 - manufacturing methodologies of Toyota Production System
 - Theory of Constraints and Lean Engineering
 - software methodologies of Agile
 - John Boyd's OODA Loop
-
+  
 Toyota, lean, constraints:    
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c526678b-4578-49cc-88b2-a0c901aa5e54" />
 James Womack invented lean at MIT for the aerospace industry.
-
-
+  
 Lean is all about constraints:  
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/35ff47db-f8d8-404d-8b46-a034ca54101f" />
-
+  
 Key concepts of the key DevOps book:  
 <img width="191" alt="image" src="https://github.com/user-attachments/assets/d518604b-05d3-4b06-8dbd-8c0a701a37c5" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/3e907bf1-1e2c-4222-b59a-bb7ed934888f" />
