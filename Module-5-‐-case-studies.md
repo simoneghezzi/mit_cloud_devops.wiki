@@ -12,14 +12,14 @@ Most new products are being priced as a service, i.e. Photoshop, or robots as a 
 In terms of **change management**, there is no fixed path to move to the cloud; however, most organizations go through 4 typical stages:
 1. **Project**: you start with one project that makes sense, is not too risky, and allows you to gain some knowledge. you give time for some education is needed. you start grounding all the buzz around the cloud, and build your own knowledge on it.
 2. **Foundation (building blocks)**: more projects start in the cloud or migrate to it, and management starts asking which capabilities must be built to move more rapidly to the cloud. Maybe 3 FTE dedicated to it, especially to provide building blocks that support i.e. with Security and Identity management. These building blocks greatly reduce the pain of migrating, and gradually, business units can move to the cloud more easily and comfortably, as more and more support processes are in place. 
-3. **Migration**: now that most of the organization is convinced, that some business units are fully on the cloud, and you have cost and ROI figures based on concrete business cases, you start moving most of your infrastructure to the cloud. 
-Here you have several approaches:  
-  - Rehost: use the hardware in the cloud and keep everything else the same. most common first step  
-  - Replatform: rehost + maybe change one or 2 tools, i.e. replace the database with one offered in the cloud  
-  - Repurchase (drop and shop): change your tools with available options in the cloud; like replatform, multiple times, still easy and gives some more modern stack  
-  - Refactor/ Rearchitect: the most difficult, done by Netflix, who i.e. made the ERP into pieces and replaced it with a more granular architecture.  
-  - Retire: retire portions of the code, buy something new   
-  - Retain: keep some portions on prem because not easy to migrate  
+3. **Migration**: now that most of the organization is convinced, that some business units are fully on the cloud, and you have cost and ROI figures based on concrete business cases, you start moving most of your infrastructure to the cloud.  
+    Here you have several approaches:  
+    - **Rehost**: use the hardware in the cloud and keep everything else the same. Most common first step  
+    - **Replatform**: rehost + maybe change one or 2 tools, i.e. replace the database with one offered in the cloud  
+    - **Repurchase (drop and shop)**: change your tools with available options in the cloud; like replatform, multiple times, still easy and gives some more modern stack  
+    - **Refactor / Rearchitect**: the most difficult, done by Netflix, who i.e. made the ERP into pieces and replaced it with a more granular architecture  
+    - **Retire**: retire portions of the code, buy something new  
+    - **Retain**: keep some portions on-prem because they’re not easy to migrate  
 
 4. **Re-invention**: initially you might simply migrate your existing technology to the cloud as-is, but once you are in the cloud, you start enjoying much more flexibility to experiment with new architectures and to innovate. Netflix re-wrote many business processes to become cloud native, because the cloud has different rules and you partially need to adapt to those.
 
