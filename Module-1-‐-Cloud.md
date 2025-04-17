@@ -39,7 +39,7 @@ Thankfully, there are tools that simplify this process, such as **AWS CDK**, tha
  
 **History: from Internet to the Cloud**
 The web came in the early 90's, and this made huge amounts of data available to people as well as to machines, through AI, that can now  learn the world. 
-Accenture's CEO said that half of the Fortune 500 companies in 2000 went either bankrupt or got acquired, and the main reason was their inability to become digital. Today's companie must have at least one technologist in their boards, someone who understands cloud or blockchain.  
+Accenture's CEO said that half of the Fortune 500 companies in 2000 went either bankrupt or got acquired, and the main reason was their inability to become digital. **Today's companies must have at least one technologist in their boards, someone who understands cloud or blockchain**.  
 
 Being the first to have access to some type of knowledge can give a competitive advantage; i.e. this visual is not standard yet, but imagine a team that can access these stats, for each opponent, each team member, etc.
 
