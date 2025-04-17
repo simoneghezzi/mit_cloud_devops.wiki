@@ -25,4 +25,10 @@ The evolution of the cloud:
 - 2nd Cloud: Docker, Kubernetes: each application has its own environment - Immutable infrastructure: a component is never modifies, only replaced; more predictable infrastructure, no deltas between environments
 - 3rd cloud: Kubernetes offered by all could providers, Apache Mesos to orchestrate big data
   
+The [CNCF](www.cncf.io) is trying to build an ecosystem of cloud tools, including serverless, that have no lock-in.  
+They have a roadmap where state-of-the-art is level 4.
+They offer certifications on Kubernetes and other tools that you could try.  
+  
+![image](https://github.com/user-attachments/assets/a165a699-71fb-490f-bba7-dbdcb2653db6)
+
 
