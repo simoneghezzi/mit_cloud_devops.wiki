@@ -57,7 +57,7 @@ Here are the key reads on the topic:
 - domain driven design is about Conway's law, align software architecture to business architecture
 - the elevator is about communicating at different levels
 - team topologies is also about how to organize teams devops way
-- the last one is about wardley mapping, which allows you to anticipate trends
+- the last one is about wardley mapping, which allows you see your company's maturity on each component of IT stack
   
 <img width="882" alt="image" src="https://github.com/user-attachments/assets/c5df65b6-1cf1-452d-8d30-9409ee58fe20" />
   
