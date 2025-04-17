@@ -13,6 +13,7 @@ In terms of **change management**, there is no fixed path to move to the cloud; 
 1. **Project**: you start with one project that makes sense, is not too risky, and allows you to gain some knowledge. you give time for some education is needed. you start grounding all the buzz around the cloud, and build your own knowledge on it.
 2. **Foundation (building blocks)**: more projects start in the cloud or migrate to it, and management starts asking which capabilities must be built to move more rapidly to the cloud. Maybe 3 FTE dedicated to it, especially to provide building blocks that support i.e. with Security and Identity management. These building blocks greatly reduce the pain of migrating, and gradually, business units can move to the cloud more easily and comfortably, as more and more support processes are in place. 
 3. **Migration**: now that most of the organization is convinced, that some business units are fully on the cloud, and you have cost and ROI figures based on concrete business cases, you start moving most of your infrastructure to the cloud. 
+  
 Here you have several approaches:
   - Rehost: use the hardware in the cloud and keep everything else the same. most common first step
   - Replatform: rehost + maybe change one or 2 tools, i.e. replace the database with one offered in the cloud
