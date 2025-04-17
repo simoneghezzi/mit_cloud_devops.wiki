@@ -1,7 +1,7 @@
 Half of the Fortune 500 companies in 2000, do not exist today. This has never happened in modern history.  
 MIT believes that modern companies need to change what they are optimizing for, which is not efficiency, but the ability to steer quickly, following the rapidly changing customer landscape.  
   
-### John Boyd and the OODA Loop
+### From Ford to DevOps
 One component of the Toyota production system and the japanese total quality management was inspired by an American statistician, William Edwards Deming.  
 Deming introduced the concept of Plan-Do-Check-Act which is the foundational iteration process that makes the **Kaizen, continuous improvement**, happen.
 This cycle was inspired by the OODA loop from US military pilot John Boyd. He studied performance of the F86 compared to the MIG in the Korean was, and concluded that despite the MIG being a much better fighter jet, the kill ratio was 10x better for the F86, mainly because the F86 had hydraulic steering and better visibility, and those 2 factors allowed the pilot to get feedback faster.
