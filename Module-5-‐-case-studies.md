@@ -90,7 +90,7 @@ However, across layers, there should be as little coupling as possible
 <img width="774" alt="image" src="https://github.com/user-attachments/assets/ef2bd892-fa18-4504-bcc9-d7308577ed41" />
 
 
-**Not how enterprise architecture is the in-between space where business and technology can speak a common language.**
+**Enterprise architecture is the in-between space where business and technology can speak a common language.**
 
 
 
