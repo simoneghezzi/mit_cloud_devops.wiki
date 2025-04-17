@@ -30,5 +30,6 @@ They have a roadmap where state-of-the-art is level 4.
 They offer certifications on Kubernetes and other tools that you could try.  
   
 ![image](https://github.com/user-attachments/assets/a165a699-71fb-490f-bba7-dbdcb2653db6)
+  
 
 
