@@ -34,12 +34,8 @@ Typically, something difficult with the cloud is that we have to provision machi
 We will use Docker containers as the easiest way.  
 
 Another issue is the use of **AWS CloudFormation templates**, which are required to define the infrastructure we want to deploy in the cloud. These templates are written in **JSON or YAML** and can easily grow to over **10,000 lines**, making them difficult to read, maintain, and version.
-
 Thankfully, there are tools that simplify this process — such as the **AWS Cloud Development Kit (CDK)** — which allows you to define infrastructure using **familiar programming languages** like TypeScript, Python, Java, C#, or Go.
-
-With just **20 lines of code**, the AWS CDK can generate CloudFormation templates that would otherwise require **thousands of lines in raw JSON**:
-- It lets you write infrastructure as code using TypeScript, Python, Java, C#, or Go.
-- It synthesizes your code into CloudFormation templates under the hood.  
+With just **20 lines of code**, the AWS CDK can generate CloudFormation templates that would otherwise require **thousands of lines in raw JSON**
   
 **History: from Internet to the Cloud**
 The web came in the early 90's, and this made huge amounts of data available to people as well as to machines, through AI, that can now  learn the world. 
